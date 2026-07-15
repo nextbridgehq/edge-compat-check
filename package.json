@@ -1,0 +1,60 @@
+{
+  "name": "edge-compat-check",
+  "version": "1.0.0",
+  "description": "Static-analysis dependency scanner for edge runtime compatibility — scans your Node.js dependencies for Node.js APIs that break on Vercel Edge, Cloudflare Workers, Netlify Edge, and Fastly Compute, using per-target profiles you can run locally or as a CI compatibility check.",
+  "type": "module",
+  "bin": {
+    "edge-compat-check": "src/cli.js"
+  },
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "author": {
+    "name": "Nextbridge",
+    "url": "https://nextbridge.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nextbridgehq/edge-compat-check.git"
+  },
+  "homepage": "https://github.com/nextbridgehq/edge-compat-check#readme",
+  "bugs": {
+    "url": "https://github.com/nextbridgehq/edge-compat-check/issues"
+  },
+  "packageManager": "npm@11.13.0",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "keywords": [
+    "edge-runtime",
+    "edge-compatibility",
+    "vercel-edge",
+    "cloudflare-workers",
+    "netlify-edge",
+    "fastly-compute",
+    "nodejs",
+    "node-compatibility",
+    "node-api",
+    "compatibility-checker",
+    "dependency-scanner",
+    "static-analysis",
+    "ci",
+    "serverless",
+    "edge-functions",
+    "middleware",
+    "wintercg",
+    "nextjs",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
